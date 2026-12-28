@@ -1,5 +1,6 @@
 import tkinter as tk
 from tkinter import font as tkfont
+import GUI_Functions as gf
 
 # --- VARIABLES DE CONFIGURACION VISUAL ---
 
@@ -15,9 +16,9 @@ MARGIN = 24         # Margen o espaciado horizontal
 # buscarlos por todo el código de la interfaz.
 
 OPTIONS = [
-    ("New Note", "Create", "Write a new note", None),
-    ("New Folder", "Create", "Make a new folder", None),
-    ("Open Folders", "Browse", "See your existing folders", None),
+    ("New Note", "Create", "Write a new note", gf.new_note),                    # Estas funciones son prototipos
+    ("New Folder", "Create", "Make a new folder", gf.new_folder),               # Prototipo
+    ("Open Folders", "Browse", "See your existing folders", gf.open_folder),    # Prototipo
 ]
 
 selection = 0 # Leccion de opciones, empieza en 0 para sumar y restar, la idea es usar las teclas.
